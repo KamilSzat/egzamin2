@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="egzamin2.MainPage" Title="Wzornik kolorów RGB. Wykonał: Kamil Szat"
+             BackgroundColor="Cornsilk">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <BoxView x:Name="box1"
+                     HeightRequest="100"
+                     WidthRequest="300"
+                     Color="White"
+                     HorizontalOptions="Center"
+                     Margin="0, 20"
+                /> 
+
+            <Label
+                Text="Dobierz kolor suwakami i zapisz przyciskiem."
+                 TextColor=" black"
+                Margin="47, 60, 0, 0"
+            />
+            <Grid ColumnDefinitions="50, *, 50" Margin="0, 10">
+                <Label 
+                    Text="R"
+                    TextColor="Black"
+                    Grid.Column="0"
+                   HorizontalOptions="Start" 
+                  />
+
+                <Slider Grid.Column="1" 
+                     Minimum="0" Maximum="255" 
+                     x:Name="slValue1"
+                        Value="255"
+                />
+                <Label 
+                    x:Name="lblR"
+                Text="255"
+                TextColor="Black"
+                Grid.Column="2"
+                HorizontalOptions="Center" 
+                VerticalOptions="End"/>
+                
+            </Grid>
+
+            <Grid ColumnDefinitions="50, *, 50"  Margin="0, 10">
+                
+                <Label 
+                Text="G"
+                TextColor="Black"
+                Grid.Column="0"
+                HorizontalOptions="Start" 
+                    />
+
+                <Slider Grid.Column="1" 
+                Minimum="0" Maximum="255" 
+                x:Name="slValue2"
+                  Value="255"
+                        />
+                <Label 
+                    x:Name="lblG"
+                Text="255"
+                 TextColor="Black"
+                Grid.Column="2"
+                HorizontalOptions="Center" 
+                VerticalOptions="End"/>
+            </Grid>
+
+            <Grid ColumnDefinitions="50, *, 50"  Margin="0, 10">
+                <Label 
+               Text="B"
+                TextColor="Black"
+                 Grid.Column="0"
+                HorizontalOptions="Start" 
+            />
+                <Slider Grid.Column="1" 
+                        
+                 Minimum="0" Maximum="255" 
+                  x:Name="slValue3"
+                   Value="255"
+                />
+                <Label 
+                    x:Name="lblB"
+                 Text="255"
+                 TextColor="Black"
+                 Grid.Column="2"
+                 HorizontalOptions="Center" 
+                 VerticalOptions="End"
+                    />
+            </Grid>
+
+            <Button x:Name="buttPobierz"
+                Text="Pobierz"
+                BackgroundColor="Peru"
+                MaximumWidthRequest="250"
+               Margin="0, 10, 20, 10"
+                ToolTipProperties.Text="Click to Save your data" 
+                />
+            <BoxView x:Name="box2"
+                     HeightRequest="100"
+                     WidthRequest="150"
+                     Color="Wheat"
+                     HorizontalOptions="Center"
+                     Margin="0, 5"
+                />
+            <Label
+                x:Name="lblRGB"
+                Text="255, 255, 255"
+                FontSize="15"
+                HorizontalOptions="Center"
+                TextColor="Black"
+                />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

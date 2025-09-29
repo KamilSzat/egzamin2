@@ -1,0 +1,14 @@
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\bin\Debug\net8.0\egzamin.exe
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\bin\Debug\net8.0\egzamin.deps.json
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\bin\Debug\net8.0\egzamin.runtimeconfig.json
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\bin\Debug\net8.0\egzamin.dll
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\bin\Debug\net8.0\egzamin.pdb
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\obj\Debug\net8.0\egzamin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\obj\Debug\net8.0\egzamin.AssemblyInfoInputs.cache
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\obj\Debug\net8.0\egzamin.AssemblyInfo.cs
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\obj\Debug\net8.0\egzamin.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\obj\Debug\net8.0\egzamin.dll
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\obj\Debug\net8.0\refint\egzamin.dll
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\obj\Debug\net8.0\egzamin.pdb
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\obj\Debug\net8.0\egzamin.genruntimeconfig.cache
+C:\Users\5m\Desktop\projekty visual studio\egzamin\egzamin\obj\Debug\net8.0\ref\egzamin.dll
